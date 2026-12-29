@@ -1,3 +1,12 @@
+## [1.0.1] - 2026-12-30
+
+### Ditambahkan
+- **Pembaruan otomatis (auto update)** dengan tombol **Nanti** / **Update Sekarang**, lalu popup progres unduhan (persen, ukuran terunduh/total, kecepatan internet, sisa waktu, Batalkan).
+- Tab **About** di Pengaturan: versi aplikasi, rilis terbaru, changelog terbaru, tautan **Full changelog**, tombol **Periksa pembaruan**, dan toggle **Auto update** (default aktif).
+- Mode auto update: saat aktif, pembaruan diunduh dan dipasang senyap ketika WallpaperKu dibuka, lalu notifikasi versi baru + changelog muncul sekali. Saat nonaktif.
+- Pemasang update in-process (`WallpaperKu.exe --apply-update`) dengan cadangan/rollback otomatis, verifikasi SHA-256, dan pembersihan file sisa.
+
+
 ## [1.0.0] - 2026-12-30
 
 Rilis pertama.
