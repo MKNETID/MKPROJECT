@@ -1,3 +1,17 @@
+## [1.1.0] - 2026-12-30
+
+### Diperbaiki
+- **Engine SceneScript**:
+  - `destroyLayer` kini benar-benar menyembunyikan layer statis (dan menghentikan video), sehingga intro wallpaper berjalan sekali lalu tetap di gambar akhir.
+  - API wallpaper interaktif: `getLayerByID`, `createLayer` (objek dengan transform), `sortLayer`, mesh dinamis (`createModelData`/`applyData`), `setMaterialProperty` pada efek, posisi kursor dalam piksel, dan `engine.screenResolution` mengikuti ukuran monitor.
+  - `localStorage` kini persisten per wallpaper (`%LOCALAPPDATA%\wallpaperku\script-storage\`), sehingga layar konfigurasi di dalam wallpaper tersimpan dan tidak muncul lagi saat dimulai ulang. Tombol **Atur ulang** menghapusnya.
+  - Batas waktu eksekusi script dinaikkan (50 ms → 500 ms) agar script animasi berat tidak dinonaktifkan pada frame pertama.
+- **Deteksi Wallpaper Engine**: saat opsi deteksi dimatikan, wallpaper bawaan/lokal Wallpaper Engine (`defaultprojects`, `myprojects`) tidak lagi muncul di tab Installed.
+- **Warna teks changelog**: teks di popup pembaruan, tab About, dan Full changelog kini terbaca jelas.
+
+### Diubah
+- Pengaturan **langsung diterapkan tanpa tombol OK/Batal** (slider/folder memakai jeda singkat; menutup dialog menunggu perubahan tertunda). Subtitle header menampilkan "Menerapkan..." saat diterapkan.
+  
 ## [1.0.1] - 2026-12-30
 
 ### Ditambahkan
