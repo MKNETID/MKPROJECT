@@ -1,3 +1,23 @@
+## [1.1.1] - 2026-12-31
+
+### Ditambahkan
+- **Wizard pengaturan singkat** saat pertama kali dipasang: 3 slide (General → Performance → Selesai) dan tidak bisa ditutup selain dengan tombol **Selesai**. Bila konfigurasi hilang tapi aplikasi tetap jalan otomatis (`--minimized`), wizard dilewati dan pengaturan default dipakai.
+- Tombol **Sedang Dipakai** kini berubah menjadi **Lepas wallpaper** saat kursor diarahkan, dan klik melepas/menghentikan wallpaper.
+
+### Diubah
+- Panel kanan wallpaper diperbaiki.
+- Properti `project.json` ditampilkan label memakai terjemahan wallpaper (`localization`), header grup, garis pemisah, paragraf info dengan **tebal** dan tautan yang bisa diklik, toggle kecil, slider dan combobox satu baris. Properti `image`/`usershortcut`/`scenetexture` tidak lagi ditampilkan sebagai kotak kosong.
+- Tombol **Terapkan** dan **Hapus** kini bersebelahan; tombol Hapus dibuat kecil (ikon saja).
+- Tab **Workshop**: judul menjadi "Workshop", subtitle hanya "Halaman X dari Y".
+- Tab **Installed** dan **Workshop**: jumlah kolom kartu menyesuaikan lebar jendela sehingga ukuran kartu tidak ikut membesar saat dimaksimalkan.
+- Dialog **Pengaturan**: semua teks petunjuk/deskripsi dihapus; kotak folder Workshop langsung menampilkan folder bawaan (browse/reset mengubahnya).
+- Label opsi deteksi menjadi **"Deteksi wallpaper WE"**.
+- Default batas FPS diubah menjadi **25**.
+
+### Diperbaiki
+- **Preview gambar statis** di Workshop (dan kartu Installed) tidak lagi memakai gambar wallpaper sebelumnya saat berpindah item.
+- Jendela yang **dimaksimalkan** kini muat di area kerja monitor (taskbar tetap terlihat).
+
 ## [1.1.0] - 2026-12-30
 
 ### Diperbaiki
